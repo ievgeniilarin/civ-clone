@@ -124,3 +124,7 @@ Each platform subfolder also holds that platform's manifest, where it has one:
 
 The MonoGame version is managed centrally in `Directory.Packages.props`, to make it easier to update the entire project at once. You can still override it per project if you need to.
 
+
+## GitHub Pages
+
+Pushes to `main` publish the WebGL2 build to <https://ievgeniilarin.github.io/civ-clone/> via GitHub Actions. The workflow uploads `publish/wwwroot/`; generated files are not committed.
